@@ -1,0 +1,6 @@
+{
+  "name": "Etagi.com — Sea Breeze Reportage Mənzil Ödəniş Hesablama Sistemi",
+  "description": "Etagi.com · Sea Breeze · Reportage Tikinti Layihəsi üzrə mənzil axtarışı, ödəniş paketlərinin müqayisəsi və kommersiya təklifi hesablama sistemi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
